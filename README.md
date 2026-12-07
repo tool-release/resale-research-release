@@ -123,4 +123,4 @@ Releases の最新にある `ResaleResearch_*_x64-setup.exe` を保存して実�
 
 ## このページについて
 
-`resale-research-release` は、ResaleResearch の Windows インストーラを配布するリポジトリです。ソースコードは入っていません。入手は [Releases](https://github.com/tool-resale/resale-research-release/releases/latest) の `ResaleResearch_*_x64-setup.exe` からです。
+`resale-research-release` は、ResaleResearch の Windows インストーラを配布するリポジトリです。ソースコードは入っていません。入手は [Releases](https://github.com/tool-release/resale-research-release/releases/latest) の `ResaleResearch_*_x64-setup.exe` からです。
